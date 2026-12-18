@@ -3,7 +3,7 @@
 
 
 ## Last project
-[GGswitch](https://github.com/MyloRaccoon/GGswitch) : Switch manager add-on for the Godot game engine
+[Gravity Guy](https://github.com/MyloRaccoon/proto_gravity_guy) : 2D Gravity based puzzle platformer prototype in Godot
 
 
 ## Connect with me:
